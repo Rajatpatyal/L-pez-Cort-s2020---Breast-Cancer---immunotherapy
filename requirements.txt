@@ -1,0 +1,26 @@
+# 🧬 Breast Cancer Protein Prediction - Requirements
+
+# Core libraries
+
+numpy>=1.23
+pandas>=1.5
+
+# Machine Learning
+
+scikit-learn>=1.2
+
+# ONNX inference
+
+onnxruntime>=1.15
+
+# Visualization
+
+matplotlib>=3.6
+
+# Optional (only if you save/load scaler or selector)
+
+joblib>=1.2
+
+# Optional (only if exporting models to ONNX)
+
+skl2onnx>=1.14
